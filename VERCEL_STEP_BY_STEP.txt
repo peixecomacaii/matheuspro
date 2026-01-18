@@ -1,0 +1,321 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║         🚀 PASSO-A-PASSO - ADICIONAR VARIÁVEIS NO VERCEL                   ║
+║                                                                              ║
+║                     Visual detalhado para cada clique                        ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+ANTES DE COMEÇAR
+════════════════════════════════════════════════════════════════════════════════
+
+Você precisa ter:
+✅ Conta Vercel criada (https://vercel.com)
+✅ Projeto "matheuspro" importado no Vercel
+✅ Valores das 8 variáveis (veja ENV_VARIABLES_GUIDE.txt)
+
+
+PASSO 1: ABRIR DASHBOARD VERCEL
+════════════════════════════════════════════════════════════════════════════════
+
+1. Abra: https://vercel.com/dashboard
+2. Você verá lista de projetos
+3. Clique em: "matheuspro"
+
+Visual:
+┌─ Vercel Dashboard
+│  ├─ Projects
+│  │  ├─ project1
+│  │  ├─ project2
+│  │  └─ matheuspro ← CLIQUE AQUI
+│  └─ ...
+└─ ...
+
+
+PASSO 2: ENTRAR NAS SETTINGS
+════════════════════════════════════════════════════════════════════════════════
+
+1. No menu superior, clique: "Settings"
+2. Você verá menu lateral esquerdo
+
+Visual:
+┌─ matheuspro Project
+│  ├─ Deployments
+│  ├─ Settings ← CLIQUE AQUI
+│  ├─ Analytics
+│  ├─ Integrations
+│  └─ ...
+└─ ...
+
+
+PASSO 3: ABRIR ENVIRONMENT VARIABLES
+════════════════════════════════════════════════════════════════════════════════
+
+1. No menu lateral, clique: "Environment Variables"
+2. Você verá:
+   ├─ Uma caixa para "Add New"
+   └─ Lista vazia (ou com variáveis antigas)
+
+Visual:
+┌─ Settings
+│  ├─ General
+│  ├─ Environment Variables ← CLIQUE AQUI
+│  ├─ Domains
+│  ├─ Analytics
+│  └─ ...
+└─ ...
+
+Result:
+┌─ Environment Variables
+│  ├─ [Add New ↓]
+│  ├─ Name | Value | Environments | Actions
+│  └─ (vazio ou antigos)
+└─ ...
+
+
+PASSO 4: ADICIONAR PRIMEIRA VARIÁVEL
+════════════════════════════════════════════════════════════════════════════════
+
+Name: VITE_FIREBASE_API_KEY
+────────────────────────────
+
+1. Clique: [Add New ↓]
+2. Um formulário aparece:
+
+   ┌────────────────────────────────────┐
+   │ Name:      [VITE_FIREBASE_API_KEY] │
+   │                                    │
+   │ Value:     [Seu valor aqui...]     │
+   │                                    │
+   │ Environments:                      │
+   │ ☑ Production                       │
+   │ ☑ Preview                          │
+   │ ☑ Development                      │
+   │                                    │
+   │ [Cancel] [Save]                    │
+   └────────────────────────────────────┘
+
+3. Preencha:
+   ├─ Name: VITE_FIREBASE_API_KEY
+   ├─ Value: AIzaSyD....... (sua chave do Firebase)
+   └─ Deixe todos os Environments marcados ✅
+
+4. Clique: [Save]
+
+
+PASSO 5: ADICIONAR SEGUNDA VARIÁVEL
+════════════════════════════════════════════════════════════════════════════════
+
+Name: VITE_FIREBASE_PROJECT_ID
+──────────────────────────────
+
+1. Clique novamente: [Add New ↓]
+2. Preencha:
+   ├─ Name: VITE_FIREBASE_PROJECT_ID
+   ├─ Value: seu-projeto (seu ID do Firebase)
+   └─ Deixe checkboxes marcados
+
+3. Clique: [Save]
+
+
+PASSO 6: ADICIONAR TERCEIRA VARIÁVEL
+════════════════════════════════════════════════════════════════════════════════
+
+Name: VITE_FIREBASE_AUTH_DOMAIN
+───────────────────────────────
+
+1. Clique: [Add New ↓]
+2. Preencha:
+   ├─ Name: VITE_FIREBASE_AUTH_DOMAIN
+   ├─ Value: seu-projeto.firebaseapp.com
+   └─ Deixe checkboxes marcados
+
+3. Clique: [Save]
+
+
+PASSO 7: ADICIONAR QUARTA VARIÁVEL
+════════════════════════════════════════════════════════════════════════════════
+
+Name: VITE_FIREBASE_STORAGE_BUCKET
+──────────────────────────────────
+
+1. Clique: [Add New ↓]
+2. Preencha:
+   ├─ Name: VITE_FIREBASE_STORAGE_BUCKET
+   ├─ Value: seu-projeto.appspot.com
+   └─ Deixe checkboxes marcados
+
+3. Clique: [Save]
+
+
+PASSO 8: ADICIONAR QUINTA VARIÁVEL
+════════════════════════════════════════════════════════════════════════════════
+
+Name: VITE_FIREBASE_MESSAGING_SENDER_ID
+───────────────────────────────────────
+
+1. Clique: [Add New ↓]
+2. Preencha:
+   ├─ Name: VITE_FIREBASE_MESSAGING_SENDER_ID
+   ├─ Value: 123456789012 (seu ID do Firebase)
+   └─ Deixe checkboxes marcados
+
+3. Clique: [Save]
+
+
+PASSO 9: ADICIONAR SEXTA VARIÁVEL
+════════════════════════════════════════════════════════════════════════════════
+
+Name: VITE_FIREBASE_APP_ID
+──────────────────────────
+
+1. Clique: [Add New ↓]
+2. Preencha:
+   ├─ Name: VITE_FIREBASE_APP_ID
+   ├─ Value: 1:123456789:web:abc (seu App ID do Firebase)
+   └─ Deixe checkboxes marcados
+
+3. Clique: [Save]
+
+
+PASSO 10: ADICIONAR SÉTIMA VARIÁVEL
+════════════════════════════════════════════════════════════════════════════════
+
+Name: VITE_GEMINI_API_KEY
+─────────────────────────
+
+1. Clique: [Add New ↓]
+2. Preencha:
+   ├─ Name: VITE_GEMINI_API_KEY
+   ├─ Value: AIzaSyD....... (sua chave Gemini)
+   └─ Deixe checkboxes marcados
+
+3. Clique: [Save]
+
+
+PASSO 11: ADICIONAR OITAVA VARIÁVEL
+════════════════════════════════════════════════════════════════════════════════
+
+Name: VITE_APP_ID
+─────────────────
+
+1. Clique: [Add New ↓]
+2. Preencha:
+   ├─ Name: VITE_APP_ID
+   ├─ Value: matheuspro (ou seu identificador)
+   └─ Deixe checkboxes marcados
+
+3. Clique: [Save]
+
+
+PASSO 12: VERIFICAR TODAS
+════════════════════════════════════════════════════════════════════════════════
+
+Após adicionar todas as 8:
+
+┌─ Environment Variables
+│  ├─ [Add New ↓]
+│  ├─ VITE_FIREBASE_API_KEY .......................... ✅
+│  ├─ VITE_FIREBASE_PROJECT_ID ....................... ✅
+│  ├─ VITE_FIREBASE_AUTH_DOMAIN ...................... ✅
+│  ├─ VITE_FIREBASE_STORAGE_BUCKET ................... ✅
+│  ├─ VITE_FIREBASE_MESSAGING_SENDER_ID ............. ✅
+│  ├─ VITE_FIREBASE_APP_ID ........................... ✅
+│  ├─ VITE_GEMINI_API_KEY ............................ ✅
+│  └─ VITE_APP_ID .................................... ✅
+└─ ...
+
+Todos com ✅ (verde) significa OK!
+
+
+PASSO 13: FAZER REDEPLOY
+════════════════════════════════════════════════════════════════════════════════
+
+Agora precisa fazer REDEPLOY para ativar as variáveis:
+
+1. Volte para o projeto: clique em "matheuspro" (no topo)
+2. Clique em: "Deployments" (menu superior)
+3. Veja o deployment mais recente (no topo)
+4. Clique nele (a caixa cinza do deploy)
+5. No canto superior direito, clique: "Redeploy"
+
+Visual:
+┌─ matheuspro
+│  ├─ Deployments ← CLIQUE AQUI
+│  ├─ Settings
+│  └─ ...
+└─ ...
+
+Result:
+┌─ Deployments
+│  ├─ Latest Deploy
+│  │  └─ [Redeploy ↓] ← CLIQUE AQUI
+│  ├─ 2025-01-18 Deploy #5 ✅
+│  ├─ 2025-01-18 Deploy #4 ✅
+│  └─ ...
+└─ ...
+
+
+PASSO 14: AGUARDAR DEPLOY
+════════════════════════════════════════════════════════════════════════════════
+
+Deploy em progresso:
+├─ Status: "Building..." (pode demorar 1-3 minutos)
+├─ Ver log detalhado disponível
+└─ Aguarde até ficar verde: "Ready" ou "Deployed"
+
+Visual durante build:
+┌─ Building
+│  ├─ Installing dependencies... ✓
+│  ├─ Building project... (⏳ esperando)
+│  ├─ Optimizing build... 
+│  └─ Deploying... 
+└─ ...
+
+Após terminar:
+┌─ Deployment successful ✅
+│  ├─ Status: Ready
+│  ├─ URL: https://matheuspro.vercel.app
+│  └─ Last updated: 5 minutes ago
+└─ ...
+
+
+PASSO 15: TESTAR
+════════════════════════════════════════════════════════════════════════════════
+
+1. Clique na URL: https://matheuspro.vercel.app
+2. Seu app abre!
+3. Selecione um modo (SALES, TECH, ou MARKETING)
+4. Faça uma pergunta
+5. Aguarde resposta da IA
+
+Se funciona:
+└─ ✅ Variáveis configuradas com sucesso!
+
+Se erro:
+├─ Abra: DevTools (F12)
+├─ Veja: Console para erros
+├─ Comuns: CORS, API Key inválida, Firestore desconectado
+└─ Solução: Verificar valores copiados
+
+
+═══════════════════════════════════════════════════════════════════════════════
+✅ PRONTO!
+═══════════════════════════════════════════════════════════════════════════════
+
+Seu app está rodando com todas as variáveis em produção! 🎉
+
+Status:
+├─ ✅ Variáveis adicionadas
+├─ ✅ Deploy realizado
+├─ ✅ App acessível
+├─ ✅ IA respondendo
+└─ ✅ Production ready!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Se tiver dúvidas, veja: ENV_VARIABLES_GUIDE.txt
+
+═══════════════════════════════════════════════════════════════════════════════

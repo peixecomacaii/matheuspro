@@ -1,0 +1,111 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                  ⚠️  GIT NÃO ESTÁ INSTALADO                               ║
+║                                                                            ║
+║                    GUIA DE INSTALAÇÃO - PASSO A PASSO                     ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+PASSO 1: BAIXAR GIT
+═══════════════════════════════════════════════════════════════════════════
+
+Acesse este link no seu navegador:
+👉 https://git-scm.com/download/win
+
+Clique no link verde "Click here to download" ou na versão mais recente
+(provavelmente será Git-2.x.x-64-bit.exe)
+
+
+PASSO 2: EXECUTAR O INSTALADOR
+═══════════════════════════════════════════════════════════════════════════
+
+1. Abre o arquivo .exe que foi baixado
+2. Clique: "Next" > "Next" > "Next"... (aceite as configurações padrão)
+3. Quando chegar em "Configuring the line ending conversions"
+   → Deixe selecionado: "Checkout Windows-style, commit Unix-style"
+4. Clique: "Install"
+5. Clique: "Finish"
+
+⏱️  Leva cerca de 30 segundos
+
+
+PASSO 3: VERIFICAR INSTALAÇÃO
+═══════════════════════════════════════════════════════════════════════════
+
+1. Feche o PowerShell (se estiver aberto)
+2. Abra um novo PowerShell
+3. Execute:
+
+   git --version
+
+Se aparecer algo como "git version 2.x.x" → ✅ Git instalado com sucesso!
+
+
+PASSO 4: DEPOIS QUE GIT ESTIVER INSTALADO
+═══════════════════════════════════════════════════════════════════════════
+
+No PowerShell, execute:
+
+cd c:\Users\Matheus\Documents\matheuspro
+
+git init
+
+git config user.name "peixecomacaii"
+git config user.email "seu.email@gmail.com"
+
+git add .
+
+git commit -m "Initial commit: Matheus PRO"
+
+git branch -M main
+
+git remote add origin https://github.com/peixecomacaii/matheuspro.git
+
+git push -u origin main
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+❓ PRECISA DE AJUDA?
+
+Se o instalador não funcionar, tente:
+1. Desabilite antivírus temporariamente
+2. Rode como administrador (clique direito → Run as administrator)
+3. Tente instalar em C:\Program Files\Git
+
+Se ainda não funcionar:
+→ Abra VS Code
+→ Vá em Terminal → New Terminal
+→ Tente os comandos git de lá
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+✅ QUANDO TIVER GIT INSTALADO:
+
+Execute estes comandos no PowerShell do VS Code:
+
+cd c:\Users\Matheus\Documents\matheuspro
+git init
+git config user.name "peixecomacaii"
+git config user.email "seu.email@gmail.com"
+git add .
+git commit -m "Initial commit: Matheus PRO"
+git branch -M main
+git remote add origin https://github.com/peixecomacaii/matheuspro.git
+git push -u origin main
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+💡 DICA: USE TERMINAL DO VS CODE
+
+Em vez de PowerShell separado, use:
+1. Abra o VS Code
+2. Terminal → New Terminal
+3. Cole os comandos lá
+
+Muitas vezes funciona melhor!
+
+═══════════════════════════════════════════════════════════════════════════

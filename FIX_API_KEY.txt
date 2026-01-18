@@ -1,0 +1,90 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║            🔧 FIX: API KEY NÃO CONFIGURADA NO VERCEL                       ║
+║                                                                            ║
+║                        SIGA ESTES PASSOS:                                 ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+PASSO 1: Acesse o Dashboard do Vercel
+═══════════════════════════════════════════════════════════════════════════
+
+👉 https://vercel.com/peixecomacaiis-projects/matheuspro
+
+
+PASSO 2: Vá em SETTINGS
+═══════════════════════════════════════════════════════════════════════════
+
+Clique na aba: Settings (ou Configurações)
+
+
+PASSO 3: Environment Variables
+═══════════════════════════════════════════════════════════════════════════
+
+1. No menu esquerdo, clique: "Environment Variables"
+2. Você pode ver variáveis já listadas
+
+
+PASSO 4: VERIFICAR OU ADICIONAR A VARIÁVEL
+═══════════════════════════════════════════════════════════════════════════
+
+Se VITE_GEMINI_API_KEY já existe:
+   - Clique no ícone de edição (lápis)
+   - Mude para: AIzaSyCG3xcjnKQoNXCXs9EDrMgHmbzhZREBBD0
+   - Clique: Save
+   - Certifique-se de que está marcada para: Production
+
+Se NÃO existe:
+   - Clique: "Add New"
+   - Name: VITE_GEMINI_API_KEY
+   - Value: AIzaSyCG3xcjnKQoNXCXs9EDrMgHmbzhZREBBD0
+   - Selecione: Production (checkbox)
+   - Clique: Add
+
+
+PASSO 5: REDEPLOY
+═══════════════════════════════════════════════════════════════════════════
+
+1. Acesse: https://vercel.com/peixecomacaiis-projects/matheuspro/deployments
+2. Clique no deploy mais recente
+3. Clique: "Redeploy"
+4. Aguarde... (leva ~30 segundos)
+
+
+PASSO 6: TESTAR
+═══════════════════════════════════════════════════════════════════════════
+
+Acesse: https://matheuspro-three.vercel.app
+
+Se ainda não funcionar, limpe o cache do navegador:
+- Ctrl + Shift + Delete (abrir histórico)
+- Limpar dados de navegação
+- Recarregar a página
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+✅ CHECKLIST:
+
+[ ] Acessei https://vercel.com/peixecomacaiis-projects/matheuspro/settings
+[ ] Verifiquei "Environment Variables"
+[ ] VITE_GEMINI_API_KEY está com valor correto
+[ ] Está marcada para "Production"
+[ ] Fiz Redeploy
+[ ] Limpei cache do navegador
+[ ] Testei no https://matheuspro-three.vercel.app
+
+═══════════════════════════════════════════════════════════════════════════
+
+❓ AINDA NÃO FUNCIONA?
+
+Execute este comando para ver se a variável está lá:
+
+vercel env list
+
+Ou force um rebuild:
+
+vercel deploy --prod --force
+
+═══════════════════════════════════════════════════════════════════════════

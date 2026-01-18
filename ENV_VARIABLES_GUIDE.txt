@@ -1,0 +1,369 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║            🔐 ADICIONAR VARIÁVEIS DE AMBIENTE - GUIA COMPLETO               ║
+║                                                                              ║
+║                    Todas as 8 variáveis necessárias                         ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+📋 AS 8 VARIÁVEIS QUE VOCÊ PRECISA
+
+
+═══════════════════════════════════════════════════════════════════════════════
+1️⃣  VITE_FIREBASE_API_KEY
+═══════════════════════════════════════════════════════════════════════════════
+
+Onde encontrar:
+├─ Acesse: https://console.firebase.google.com
+├─ Seu projeto → Settings (engrenagem)
+├─ Aba: Project Settings
+├─ Procure: "Web API Key" ou "apiKey"
+└─ Copie o valor (começa com "AIza...")
+
+Exemplo:
+└─ AIzaSyDxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+Descrição:
+└─ Chave pública do Firebase (permite acesso ao projeto)
+
+
+═══════════════════════════════════════════════════════════════════════════════
+2️⃣  VITE_FIREBASE_PROJECT_ID
+═══════════════════════════════════════════════════════════════════════════════
+
+Onde encontrar:
+├─ Acesse: https://console.firebase.google.com
+├─ Seu projeto → Settings
+├─ Aba: Project Settings
+├─ Procure: "Project ID"
+└─ Copie o valor (é um ID único)
+
+Exemplo:
+└─ meu-projeto-12345
+
+Descrição:
+└─ ID único do seu projeto Firebase
+
+
+═══════════════════════════════════════════════════════════════════════════════
+3️⃣  VITE_FIREBASE_AUTH_DOMAIN
+═══════════════════════════════════════════════════════════════════════════════
+
+Onde encontrar:
+├─ Acesse: https://console.firebase.google.com
+├─ Seu projeto → Settings
+├─ Aba: Project Settings
+├─ Procure: "authDomain"
+└─ Copie o valor
+
+Exemplo:
+└─ meu-projeto-12345.firebaseapp.com
+
+Descrição:
+└─ Domínio de autenticação do Firebase
+
+
+═══════════════════════════════════════════════════════════════════════════════
+4️⃣  VITE_FIREBASE_STORAGE_BUCKET
+═══════════════════════════════════════════════════════════════════════════════
+
+Onde encontrar:
+├─ Acesse: https://console.firebase.google.com
+├─ Seu projeto → Settings
+├─ Aba: Project Settings
+├─ Procure: "storageBucket"
+└─ Copie o valor
+
+Exemplo:
+└─ meu-projeto-12345.appspot.com
+
+Descrição:
+└─ URL do bucket de armazenamento (Cloud Storage)
+
+
+═══════════════════════════════════════════════════════════════════════════════
+5️⃣  VITE_FIREBASE_MESSAGING_SENDER_ID
+═══════════════════════════════════════════════════════════════════════════════
+
+Onde encontrar:
+├─ Acesse: https://console.firebase.google.com
+├─ Seu projeto → Settings
+├─ Aba: Project Settings
+├─ Procure: "messagingSenderId"
+└─ Copie o valor (é um número)
+
+Exemplo:
+└─ 123456789012
+
+Descrição:
+└─ ID para Cloud Messaging (notificações)
+
+
+═══════════════════════════════════════════════════════════════════════════════
+6️⃣  VITE_FIREBASE_APP_ID
+═══════════════════════════════════════════════════════════════════════════════
+
+Onde encontrar:
+├─ Acesse: https://console.firebase.google.com
+├─ Seu projeto → Settings
+├─ Aba: Project Settings
+├─ Procure: "appId"
+└─ Copie o valor
+
+Exemplo:
+└─ 1:123456789012:web:abcdefg1234567890
+
+Descrição:
+└─ ID único da aplicação web
+
+
+═══════════════════════════════════════════════════════════════════════════════
+7️⃣  VITE_GEMINI_API_KEY
+═══════════════════════════════════════════════════════════════════════════════
+
+Onde encontrar:
+├─ Acesse: https://makersuite.google.com/app/apikey
+├─ Clique: "Create API Key" (se não tiver)
+└─ Copie a chave (começa com "AIza...")
+
+Exemplo:
+└─ AIzaSyDxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+Descrição:
+└─ API Key do Google Generative AI (Gemini)
+
+
+═══════════════════════════════════════════════════════════════════════════════
+8️⃣  VITE_APP_ID
+═══════════════════════════════════════════════════════════════════════════════
+
+Onde encontrar:
+├─ Você define este valor!
+├─ Pode ser qualquer identificador único
+└─ Recomendado: "matheuspro" ou similar
+
+Exemplo:
+└─ matheuspro
+
+Descrição:
+└─ Identificador único da sua aplicação
+
+
+═══════════════════════════════════════════════════════════════════════════════
+🔄 COPIAR TODAS AS VARIÁVEIS DE UMA VEZ
+═══════════════════════════════════════════════════════════════════════════════
+
+Seu ficheiro `.env.example` já tem todas:
+
+$ cat .env.example
+
+Ou abra em VS Code:
+└─ Ficheiro → .env.example
+
+Verá algo como:
+
+VITE_FIREBASE_API_KEY=AIzaSyD...
+VITE_FIREBASE_PROJECT_ID=seu-projeto
+VITE_FIREBASE_AUTH_DOMAIN=seu-projeto.firebaseapp.com
+VITE_FIREBASE_STORAGE_BUCKET=seu-projeto.appspot.com
+VITE_FIREBASE_MESSAGING_SENDER_ID=123456789
+VITE_FIREBASE_APP_ID=1:123456789:web:abc
+VITE_GEMINI_API_KEY=AIzaSyD...
+VITE_APP_ID=matheuspro
+
+
+═══════════════════════════════════════════════════════════════════════════════
+✅ OPÇÃO 1: ADICIONAR NO VERCEL DASHBOARD (Recomendado)
+═══════════════════════════════════════════════════════════════════════════════
+
+PASSO 1: Ir para Vercel
+
+1. Acesse: https://vercel.com/dashboard
+2. Clique no seu projeto: "matheuspro"
+3. Clique em: "Settings"
+4. No menu lateral, clique: "Environment Variables"
+
+
+PASSO 2: Adicionar cada variável
+
+Para CADA variável:
+
+1. Clique: "Add New ↓"
+2. Preencha:
+   ├─ Name: VITE_FIREBASE_API_KEY
+   ├─ Value: AIzaSyD... (seu valor)
+   └─ Environments: Production, Preview, Development (deixe marcado)
+3. Clique: "Save"
+4. Repita para as outras 7 variáveis
+
+PASSO 3: Redeploy
+
+Após adicionar TODAS as 8:
+
+1. Vá para: "Deployments"
+2. Clique no último deployment
+3. Clique: "Redeploy" (botão superior direito)
+4. Aguarde ~3-5 minutos
+
+✅ Pronto! Variáveis ativas em produção!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+✅ OPÇÃO 2: ADICIONAR COM VERCEL CLI
+═══════════════════════════════════════════════════════════════════════════════
+
+Se tem Vercel CLI instalado:
+
+PASSO 1: Login
+
+$ vercel login
+
+PASSO 2: Adicionar variáveis
+
+Para cada variável:
+
+$ vercel env add VITE_FIREBASE_API_KEY
+> Qual é o valor? AIzaSyD...
+> Qual environments? production, preview, development
+
+Repita para as outras 7.
+
+PASSO 3: Redeploy
+
+$ vercel --prod
+
+✅ Pronto! Deploy com variáveis!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+✅ OPÇÃO 3: TESTAR LOCALMENTE PRIMEIRO
+═══════════════════════════════════════════════════════════════════════════════
+
+PASSO 1: Criar .env.local
+
+Crie ficheiro na raiz do projeto:
+
+c:\Users\Matheus\Documents\matheuspro\.env.local
+
+PASSO 2: Adicionar variáveis
+
+Copie do .env.example e preencha com valores reais:
+
+VITE_FIREBASE_API_KEY=AIzaSyD...
+VITE_FIREBASE_PROJECT_ID=seu-projeto
+VITE_FIREBASE_AUTH_DOMAIN=seu-projeto.firebaseapp.com
+VITE_FIREBASE_STORAGE_BUCKET=seu-projeto.appspot.com
+VITE_FIREBASE_MESSAGING_SENDER_ID=123456789
+VITE_FIREBASE_APP_ID=1:123456789:web:abc
+VITE_GEMINI_API_KEY=AIzaSyD...
+VITE_APP_ID=matheuspro
+
+PASSO 3: Testar
+
+$ npm run dev
+
+Vá para http://localhost:5174 e teste!
+
+PASSO 4: Depois adicionar no Vercel
+
+Quando funcionar localmente:
+├─ Adicione as mesmas variáveis no Vercel Dashboard
+├─ Redeploy
+└─ Pronto!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+🔍 ONDE ENCONTRAR TUDO DE UMA VEZ
+═══════════════════════════════════════════════════════════════════════════════
+
+Firebase Console - Uma página tem TUDO:
+1. Acesse: https://console.firebase.google.com
+2. Seu projeto → Settings (engrenagem)
+3. Project Settings
+4. Copie: apiKey, projectId, authDomain, storageBucket, messagingSenderId, appId
+
+Gemini:
+1. Acesse: https://makersuite.google.com/app/apikey
+2. Copie a chave
+
+App ID:
+1. Você escolhe! (ex: "matheuspro")
+
+
+═══════════════════════════════════════════════════════════════════════════════
+✨ VERIFICAR SE FUNCIONOU
+═══════════════════════════════════════════════════════════════════════════════
+
+No Vercel Dashboard:
+
+1. Vá em: Settings → Environment Variables
+2. Veja a lista de 8 variáveis
+3. Todas com status: ✅ (verde)
+4. Vá em: Deployments
+5. Veja último deploy: "Ready" ou "Deployed"
+
+No seu App:
+
+1. Abra: https://seu-projeto.vercel.app
+2. Teste o seletor de modo
+3. Faça uma pergunta
+4. Deve responder com IA
+5. Dados salvos em Firestore
+
+Se tudo funciona:
+└─ ✅ Variáveis adicionadas com sucesso!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+🆘 PROBLEMAS COMUNS
+═══════════════════════════════════════════════════════════════════════════════
+
+Erro: "IA não responde"
+├─ Verificar: VITE_GEMINI_API_KEY está preenchida?
+├─ Verificar: Valor está correto?
+└─ Solução: Redeploy após adicionar
+
+Erro: "Firestore erro"
+├─ Verificar: VITE_FIREBASE_PROJECT_ID está preenchida?
+├─ Verificar: VITE_FIREBASE_API_KEY está preenchida?
+└─ Solução: Redeploy após adicionar
+
+Erro: "Variáveis indefinidas"
+├─ Verificar: Redeploy foi feito?
+├─ Verificar: 2 minutos passaram?
+└─ Solução: F5 para refresh, limpar cache
+
+Erro: "Build falhou"
+├─ Verificar: Nomes das variáveis estão exatos?
+├─ Verificar: Sem espaços extras?
+└─ Solução: Copiar exatamente de .env.example
+
+
+═══════════════════════════════════════════════════════════════════════════════
+📋 CHECKLIST FINAL
+═══════════════════════════════════════════════════════════════════════════════
+
+[ ] VITE_FIREBASE_API_KEY - Adicionada
+[ ] VITE_FIREBASE_PROJECT_ID - Adicionada
+[ ] VITE_FIREBASE_AUTH_DOMAIN - Adicionada
+[ ] VITE_FIREBASE_STORAGE_BUCKET - Adicionada
+[ ] VITE_FIREBASE_MESSAGING_SENDER_ID - Adicionada
+[ ] VITE_FIREBASE_APP_ID - Adicionada
+[ ] VITE_GEMINI_API_KEY - Adicionada
+[ ] VITE_APP_ID - Adicionada
+
+[ ] Todas em Vercel Dashboard
+[ ] Redeploy realizado
+[ ] App testado em https://seu-projeto.vercel.app
+[ ] IA respondendo
+[ ] Firestore sincronizado
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎉 PRONTO!
+
+Suas 8 variáveis estão configuradas e seu app está rodando em produção!
+
+═══════════════════════════════════════════════════════════════════════════════
