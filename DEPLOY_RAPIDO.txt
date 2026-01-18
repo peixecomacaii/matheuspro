@@ -1,0 +1,376 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║        🚀 GUIA RÁPIDO - GITHUB + VERCEL (5 PASSOS, 15 MINUTOS)             ║
+║                                                                              ║
+║                 Do seu computador para a internet!                         ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════════════════════
+PARTE 1: GITHUB (FAZER PUSH)
+═══════════════════════════════════════════════════════════════════════════════
+
+
+PASSO 1: CRIAR REPOSITÓRIO NO GITHUB
+─────────────────────────────────────
+
+1. Abra no navegador: https://github.com/new
+
+2. Preencha:
+   Repository name: matheuspro
+   Description: MATHEUS PRO - AI Consultation Platform
+   Public (para Vercel pegar facilmente)
+
+3. DEIXE DESMARCADO:
+   ☐ Add a README.md
+   ☐ Add .gitignore
+   ☐ Add a license
+
+4. Clique: [Create repository]
+
+✅ Repositório criado!
+
+
+PASSO 2: CONECTAR GITHUB LOCAL
+──────────────────────────────
+
+GitHub vai mostrar uma tela com 2 opções:
+- "…or push an existing repository from the command line"
+
+Copie EXATAMENTE estes 3 comandos (GitHub mostra personalizados):
+
+┌─────────────────────────────────────────────────────────────┐
+│ git branch -M main                                          │
+│ git remote add origin https://github.com/SEU_USER/matheuspro.git │
+│ git push -u origin main                                     │
+└─────────────────────────────────────────────────────────────┘
+
+⚠️ IMPORTANTE: Substitua "SEU_USER" pelo seu usuário GitHub
+
+
+PASSO 3: EXECUTAR NO TERMINAL
+──────────────────────────────
+
+No PowerShell (no seu computador):
+
+1. Certifique que está na pasta:
+   cd c:\Users\Matheus\Documents\matheuspro
+
+2. Copie e cole OS 3 COMANDOS (um por um):
+
+   git branch -M main
+   [Enter]
+   
+   git remote add origin https://github.com/SEU_USER/matheuspro.git
+   [Enter]
+   
+   git push -u origin main
+   [Enter]
+
+3. Pode pedir credenciais GitHub:
+   ├─ Se usar GitHub CLI: [Authorize]
+   ├─ Se usar token: Cole seu token
+   └─ Aguarde upload (~1 minuto)
+
+
+RESULTADO ESPERADO:
+───────────────────
+
+Você verá:
+├─ Counting objects: 100%
+├─ Compressing objects: 100%
+├─ Writing objects: 100%
+├─ Creating branch...
+└─ ✅ Branch 'main' set up to track 'origin/main'
+
+
+PASSO 4: VERIFICAR NO GITHUB
+────────────────────────────
+
+1. Abra: https://github.com/SEU_USER/matheuspro
+
+2. Você verá:
+   ✅ 64 files
+   ✅ Seu código online
+   ✅ Pasta src/, config/, etc
+   ✅ Pronto para Vercel!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+PARTE 2: VERCEL (FAZER DEPLOY)
+═══════════════════════════════════════════════════════════════════════════════
+
+
+PASSO 5: CRIAR CONTA VERCEL
+──────────────────────────
+
+1. Abra: https://vercel.com
+
+2. Se NÃO tem conta:
+   ├─ Clique: [Sign Up]
+   ├─ Use GitHub (mais fácil! autoriza uma vez)
+   ├─ Complete perfil
+   └─ Acesso instantâneo
+
+3. Se JÁ tem conta:
+   ├─ Faça login
+   └─ Prossiga
+
+
+PASSO 6: IMPORTAR REPOSITÓRIO
+──────────────────────────────
+
+1. Abra Vercel Dashboard: https://vercel.com/dashboard
+
+2. Clique: [Add New] (botão no topo)
+
+3. Clique: [Project]
+
+Visual do clique:
+┌─ [Add New ↓]
+│  ├─ Project ← CLIQUE AQUI
+│  ├─ Template
+│  └─ ...
+└─ ...
+
+
+PASSO 7: CONECTAR COM GITHUB
+────────────────────────────
+
+1. Tela "Import Git Repository" aparece
+
+2. Escolha: [GitHub]
+
+3. Se primeira vez:
+   ├─ Clique: [Continue with GitHub]
+   ├─ Autorize Vercel
+   └─ Retorna para dashboard
+
+4. Procure o repositório:
+   ├─ Digite: "matheuspro"
+   ├─ Aparece: seu-user/matheuspro
+   └─ Clique: [Select]
+
+
+PASSO 8: VERCEL DETECTA AUTOMATICAMENTE
+───────────────────────────────────────
+
+Vercel lê vercel.json que criamos:
+
+┌─ Configure Project
+│  ├─ Project Name: matheuspro ✅
+│  ├─ Framework: Vite ✅ (detectou!)
+│  ├─ Build Command: npm run build ✅
+│  ├─ Output Directory: dist ✅
+│  └─ [Deploy]
+└─ ...
+
+✅ Deixe TUDO COMO ESTÁ!
+
+Clique: [Deploy]
+
+
+PASSO 9: AGUARDAR BUILD
+───────────────────────
+
+Tela mostra progresso:
+
+┌─ Building...
+│  ├─ Cloning git repository...
+│  ├─ Running npm install...
+│  ├─ Running npm run build...
+│  ├─ Optimizing...
+│  └─ ⏳ Aguarde 3-5 minutos...
+└─ ...
+
+Quando terminar fica VERDE:
+
+┌─ Deployment successful! ✅
+│  ├─ Status: Ready
+│  ├─ Domains: matheuspro.vercel.app
+│  └─ View Project
+└─ ...
+
+
+PASSO 10: ADICIONAR VARIÁVEIS
+──────────────────────────────
+
+Agora PRECISA adicionar as 8 variáveis:
+
+1. No dashboard, seu projeto "matheuspro"
+2. Abra: [Settings]
+3. Clique: [Environment Variables]
+4. Clique: [Add New]
+
+Para CADA variável:
+
+   Name: VITE_FIREBASE_API_KEY
+   Value: (copie do Firebase Console)
+   ✅ Marque: Production, Preview, Development
+   [Save]
+
+   Name: VITE_FIREBASE_PROJECT_ID
+   Value: seu-projeto-id
+   ✅ Marque todos
+   [Save]
+
+   Name: VITE_FIREBASE_AUTH_DOMAIN
+   Value: seu-projeto.firebaseapp.com
+   ✅ Marque todos
+   [Save]
+
+   Name: VITE_FIREBASE_STORAGE_BUCKET
+   Value: seu-projeto.appspot.com
+   ✅ Marque todos
+   [Save]
+
+   Name: VITE_FIREBASE_MESSAGING_SENDER_ID
+   Value: 123456789012
+   ✅ Marque todos
+   [Save]
+
+   Name: VITE_FIREBASE_APP_ID
+   Value: 1:123456789:web:abc...
+   ✅ Marque todos
+   [Save]
+
+   Name: VITE_GEMINI_API_KEY
+   Value: (copie do Google AI)
+   ✅ Marque todos
+   [Save]
+
+   Name: VITE_APP_ID
+   Value: matheuspro
+   ✅ Marque todos
+   [Save]
+
+
+PASSO 11: FAZER REDEPLOY
+────────────────────────
+
+Agora precisa ativar as variáveis:
+
+1. Clique: [Deployments] (menu topo)
+2. Clique no deploy mais recente (o que acabou)
+3. Canto superior direito: [Redeploy]
+4. Clique: [Redeploy]
+
+Aguarde 3-5 min até ficar VERDE novamente
+
+
+PASSO 12: TESTAR!
+─────────────────
+
+1. Clique: [Visit]
+   OU
+   Abra no navegador: https://matheuspro.vercel.app
+
+2. Seu app carrega! 🎉
+
+3. Teste:
+   ├─ Selecione modo: SALES, TECH, ou MARKETING
+   ├─ Faça uma pergunta
+   ├─ Aguarde resposta da IA
+   └─ Se responder = ✅ SUCESSO!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+RESUMO - O QUE VOCÊ FEZ
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ Passo 1-4: GitHub
+   └─ Seu código está online em GitHub
+
+✅ Passo 5-9: Vercel Deployment
+   └─ Seu app está rodando em: https://matheuspro.vercel.app
+
+✅ Passo 10-11: Variáveis
+   └─ Firebase + Gemini configurados em produção
+
+✅ Passo 12: Teste
+   └─ App funcionando com IA respondendo
+
+
+═══════════════════════════════════════════════════════════════════════════════
+PRÓXIMOS PASSOS
+═══════════════════════════════════════════════════════════════════════════════
+
+Quando quiser ATUALIZAR seu código:
+
+1. Faça mudanças no seu editor
+2. No terminal:
+   git add .
+   git commit -m "Descrição da mudança"
+   git push origin main
+
+3. Vercel detecta automaticamente:
+   ├─ Nova build iniciada
+   ├─ Você recebe email
+   ├─ App atualiza sozinho
+   └─ ~3-5 min até "Ready"
+
+
+═══════════════════════════════════════════════════════════════════════════════
+CHECKLIST FINAL
+═══════════════════════════════════════════════════════════════════════════════
+
+GitHub:
+☑ Repositório criado em github.com
+☑ git push executado
+☑ Código visível em GitHub
+
+Vercel:
+☑ Conta criada/login
+☑ Repositório importado
+☑ Build completado com sucesso
+☑ Status: "Ready" (verde)
+
+Variáveis:
+☑ 8 variáveis adicionadas
+☑ Todos os Environments marcados
+☑ Redeploy executado
+
+Teste:
+☑ App abrindo: https://matheuspro.vercel.app
+☑ IA respondendo perguntas
+☑ Firestore salvando dados
+☑ ✅ PRODUÇÃO ATIVA!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+TROUBLESHOOTING RÁPIDO
+═══════════════════════════════════════════════════════════════════════════════
+
+❌ "Error pushing to GitHub"
+   → Solução: Verificar token/credenciais
+   → Tentar: git push origin main novamente
+
+❌ "Build failed no Vercel"
+   → Solução: Cheque npm run build local
+   → Verificar package.json existe
+   → Ver logs no Vercel: Deployments → Build Logs
+
+❌ "App branco/erro ao abrir"
+   → Solução: F12 → Console para ver erro
+   → Verificar se 8 variáveis foram adicionadas
+   → Fazer Redeploy
+
+❌ "IA não responde"
+   → Solução: Verificar VITE_GEMINI_API_KEY está correto
+   → Fazer Redeploy
+
+✅ Se tudo funcionar: PARABÉNS! 🎉
+
+
+═══════════════════════════════════════════════════════════════════════════════
+Links Úteis
+═══════════════════════════════════════════════════════════════════════════════
+
+GitHub: https://github.com/new
+Vercel: https://vercel.com/dashboard
+Firebase: https://console.firebase.google.com
+Google AI: https://makersuite.google.com/app/apikey
+
+
+═══════════════════════════════════════════════════════════════════════════════
